@@ -1,0 +1,61 @@
+const galleries = {
+  caws: [
+    ['assets/photos/caws-01.jpg', 'Water purification system piping and filtration assembly', 'SYSTEM DETAIL'],
+    ['assets/photos/caws-02.jpg', 'Water treatment system installation in the Collaboratory', 'SYSTEM OVERVIEW'],
+    ['assets/photos/caws-03.jpg', 'Water treatment equipment and instrumentation', 'TESTING SETUP']
+  ],
+  rebar: [
+    ['assets/photos/rebar-01.jpg', 'Rebar truss specimen prepared for evaluation', 'TRUSS SPECIMEN'],
+    ['assets/photos/rebar-02.jpg', 'Rebar truss test setup', 'TEST SETUP'],
+    ['assets/photos/rebar-03.jpg', 'Rebar truss member and geometry detail', 'MEMBER DETAIL'],
+    ['assets/photos/rebar-04.jpg', 'Structural testing apparatus and specimen', 'APPARATUS']
+  ],
+  penndot: [
+    ['assets/photos/penndot-01.jpg', 'Field measurement of bridge construction member', 'FIELD MEASUREMENT'],
+    ['assets/photos/penndot-02.jpg', 'Bridge construction and earthwork site', 'CONSTRUCTION SITE'],
+    ['assets/photos/penndot-03.jpg', 'Concrete placement at bridge foundation', 'CONCRETE PLACEMENT'],
+    ['assets/photos/penndot-04.jpg', 'Concrete quality-control sampling and testing', 'MATERIALS TESTING'],
+    ['assets/photos/penndot-05.jpg', 'Crane and construction equipment at bridge site', 'BRIDGE WORK'],
+    ['assets/photos/penndot-06.jpg', 'Bridge structure inspection beneath deck', 'STRUCTURE'],
+    ['assets/photos/penndot-07.jpg', 'Bridge formwork and reinforcement installation', 'FORMWORK'],
+    ['assets/photos/penndot-08.jpg', 'Nighttime bridge beam lift with field crew', 'NIGHT WORK'],
+    ['assets/photos/penndot-09.jpg', 'Bridge girders and elevated access equipment', 'GIRDER WORK'],
+    ['assets/photos/penndot-10.jpg', 'Construction team observing foundation operations', 'FIELD OPERATIONS'],
+    ['assets/photos/penndot-11.jpg', 'Bridge construction operation with cranes', 'SITE OPERATIONS'],
+    ['assets/photos/penndot-12.jpg', 'Bridge deck reinforcing steel and finishing equipment', 'DECK REINFORCEMENT'],
+    ['assets/photos/penndot-13.jpg', 'Nighttime bridge demolition operation', 'DEMOLITION'],
+    ['assets/photos/penndot-14.jpg', 'Bridge abutment and concrete structural work', 'ABUTMENT']
+  ]
+};
+
+document.querySelectorAll('[data-gallery]').forEach((gallery) => {
+  const key = gallery.dataset.gallery;
+  (galleries[key] || []).forEach(([src, alt, label], index) => {
+    const tile = document.createElement('figure');
+    tile.className = 'photo-tile';
+    const image = document.createElement('img');
+    image.src = src;
+    image.alt = alt;
+    image.loading = 'lazy';
+    image.onerror = () => { image.hidden = true; tile.classList.add('photo-placeholder'); };
+    const caption = document.createElement('figcaption');
+    caption.className = 'tile-label';
+    caption.textContent = `${String(index + 1).padStart(2, '0')} / ${label}`;
+    tile.append(image, caption);
+    gallery.append(tile);
+  });
+});
+
+const menuButton = document.querySelector('.menu-toggle');
+const nav = document.querySelector('#primary-nav');
+menuButton?.addEventListener('click', () => {
+  const expanded = menuButton.getAttribute('aria-expanded') === 'true';
+  menuButton.setAttribute('aria-expanded', String(!expanded));
+  menuButton.setAttribute('aria-label', expanded ? 'Open navigation' : 'Close navigation');
+  nav.classList.toggle('is-open', !expanded);
+});
+nav?.querySelectorAll('a').forEach((link) => link.addEventListener('click', () => {
+  nav.classList.remove('is-open');
+  menuButton?.setAttribute('aria-expanded', 'false');
+  menuButton?.setAttribute('aria-label', 'Open navigation');
+}));
