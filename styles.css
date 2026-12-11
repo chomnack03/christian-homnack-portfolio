@@ -5,3 +5,6 @@
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}}
 .project-rebar .photo-strip{grid-template-columns:repeat(4,1fr)}
 @media(max-width:700px){.project-rebar .photo-strip{grid-template-columns:repeat(2,1fr)}}
+.involvement-art{display:grid;place-items:center;padding:24px;background:#fff}
+.involvement-art:before{display:none}
+.involvement-logo{display:block;width:100%;max-width:440px;height:auto;object-fit:contain}
