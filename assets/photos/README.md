@@ -3,7 +3,7 @@
 Place image files in this folder with the exact filenames below to populate the photo galleries. The page has designed visual fallbacks until you add the originals.
 
 ## Portrait
-- `christian-homnack.jpg` — headshot
+- `christian-homnack.png` — headshot
 
 ## CAWS water project
 - `caws-01.jpg` through `caws-03.jpg`
