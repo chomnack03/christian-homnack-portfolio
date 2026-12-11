@@ -19,9 +19,9 @@ const galleries = {
     ['assets/photos/penndot-06.png', 'Nighttime work platform beneath bridge girders', 'GIRDER INSPECTION'],
     ['assets/photos/penndot-07.png', 'Crane lifting a concrete bridge girder into position at night', 'GIRDER PLACEMENT'],
     ['assets/photos/penndot-08.png', 'Bridge abutment formwork and reinforcing steel installation', 'ABUTMENT FORMWORK'],
-    ['assets/photos/penndot-09.jpg', 'Bridge girders and elevated access equipment', 'GIRDER WORK'],
-    ['assets/photos/penndot-10.jpg', 'Construction team observing foundation operations', 'FIELD OPERATIONS'],
-    ['assets/photos/penndot-11.jpg', 'Bridge construction operation with cranes', 'SITE OPERATIONS'],
+    ['assets/photos/penndot-09.png', 'Bridge construction site with crane and loader', 'CONSTRUCTION SITE'],
+    ['assets/photos/penndot-10.png', 'Concrete quality-control sampling and testing', 'CONCRETE TESTING'],
+    ['assets/photos/penndot-11.png', 'Concrete placement into a bridge form using a bucket', 'CONCRETE PLACEMENT'],
     ['assets/photos/penndot-12.jpg', 'Bridge deck reinforcing steel and finishing equipment', 'DECK REINFORCEMENT'],
     ['assets/photos/penndot-13.jpg', 'Nighttime bridge demolition operation', 'DEMOLITION'],
     ['assets/photos/penndot-14.jpg', 'Bridge abutment and concrete structural work', 'ABUTMENT']
