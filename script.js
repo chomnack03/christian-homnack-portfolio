@@ -1,8 +1,8 @@
 const galleries = {
   caws: [
-    ['assets/photos/caws-01.jpg', 'Water purification system piping and filtration assembly', 'SYSTEM DETAIL'],
-    ['assets/photos/caws-02.jpg', 'Water treatment system installation in the Collaboratory', 'SYSTEM OVERVIEW'],
-    ['assets/photos/caws-03.jpg', 'Water treatment equipment and instrumentation', 'TESTING SETUP']
+    ['assets/photos/caws-01.jpg', 'Close-up of the CAWS water system filter housing, piping, and pressure gauge', 'FILTER ASSEMBLY'],
+    ['assets/photos/caws-02.jpg', 'Full-scale Clean Accessible Water Solutions treatment system', 'SYSTEM OVERVIEW'],
+    ['assets/photos/caws-03.jpg', 'Close-up of a cartridge filter housing and connected water lines', 'FILTRATION DETAIL']
   ],
   rebar: [
     ['assets/photos/rebar-01.jpg', 'Rebar truss specimen prepared for evaluation', 'TRUSS SPECIMEN'],
