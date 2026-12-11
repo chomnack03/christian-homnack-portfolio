@@ -5,10 +5,10 @@ const galleries = {
     ['assets/photos/caws-03.jpg', 'Close-up of a cartridge filter housing and connected water lines', 'FILTRATION DETAIL']
   ],
   rebar: [
-    ['assets/photos/rebar-01.jpg', 'Rebar truss specimen prepared for evaluation', 'TRUSS SPECIMEN'],
-    ['assets/photos/rebar-02.jpg', 'Rebar truss test setup', 'TEST SETUP'],
-    ['assets/photos/rebar-03.jpg', 'Rebar truss member and geometry detail', 'MEMBER DETAIL'],
-    ['assets/photos/rebar-04.jpg', 'Structural testing apparatus and specimen', 'APPARATUS']
+    ['assets/photos/rebar-01.jpg', 'Water filtration and structural testing system components', 'SYSTEM DETAIL'],
+    ['assets/photos/rebar-02.jpg', 'Project equipment and testing setup', 'TESTING SETUP'],
+    ['assets/photos/rebar-03.jpg', 'Project equipment component detail', 'COMPONENT DETAIL'],
+    ['assets/photos/rebar-04.jpg', 'Structural member and connection detail', 'MEMBER DETAIL']
   ],
   penndot: [
     ['assets/photos/penndot-01.png', 'Bridge abutment and concrete wall under construction', 'BRIDGE ABUTMENT'],
