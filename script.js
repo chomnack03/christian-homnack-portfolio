@@ -22,9 +22,9 @@ const galleries = {
     ['assets/photos/penndot-09.png', 'Bridge construction site with crane and loader', 'CONSTRUCTION SITE'],
     ['assets/photos/penndot-10.png', 'Concrete quality-control sampling and testing', 'CONCRETE TESTING'],
     ['assets/photos/penndot-11.png', 'Concrete placement into a bridge form using a bucket', 'CONCRETE PLACEMENT'],
-    ['assets/photos/penndot-12.jpg', 'Bridge deck reinforcing steel and finishing equipment', 'DECK REINFORCEMENT'],
-    ['assets/photos/penndot-13.jpg', 'Nighttime bridge demolition operation', 'DEMOLITION'],
-    ['assets/photos/penndot-14.jpg', 'Bridge abutment and concrete structural work', 'ABUTMENT']
+    ['assets/photos/penndot-12.png', 'Bridge demolition and earthwork with crane and excavator', 'BRIDGE DEMOLITION'],
+    ['assets/photos/penndot-13.png', 'Field measurement of a concrete bridge pier', 'FIELD MEASUREMENT'],
+    ['assets/photos/penndot-14.png', 'Bridge underside and support structure inspection view', 'BRIDGE STRUCTURE']
   ]
 };
 
