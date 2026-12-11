@@ -11,10 +11,10 @@ const galleries = {
     ['assets/photos/rebar-04.jpg', 'Structural testing apparatus and specimen', 'APPARATUS']
   ],
   penndot: [
-    ['assets/photos/penndot-01.jpg', 'Field measurement of bridge construction member', 'FIELD MEASUREMENT'],
-    ['assets/photos/penndot-02.jpg', 'Bridge construction and earthwork site', 'CONSTRUCTION SITE'],
-    ['assets/photos/penndot-03.jpg', 'Concrete placement at bridge foundation', 'CONCRETE PLACEMENT'],
-    ['assets/photos/penndot-04.jpg', 'Concrete quality-control sampling and testing', 'MATERIALS TESTING'],
+    ['assets/photos/penndot-01.png', 'Bridge abutment and concrete wall under construction', 'BRIDGE ABUTMENT'],
+    ['assets/photos/penndot-02.png', 'Nighttime demolition work on an interstate bridge', 'NIGHT DEMOLITION'],
+    ['assets/photos/penndot-03.png', 'Bridge deck reinforcement and paving gantry', 'DECK CONSTRUCTION'],
+    ['assets/photos/penndot-04.png', 'Bridge deck construction with concrete pump and crane', 'BRIDGE DECK'],
     ['assets/photos/penndot-05.jpg', 'Crane and construction equipment at bridge site', 'BRIDGE WORK'],
     ['assets/photos/penndot-06.jpg', 'Bridge structure inspection beneath deck', 'STRUCTURE'],
     ['assets/photos/penndot-07.jpg', 'Bridge formwork and reinforcement installation', 'FORMWORK'],
